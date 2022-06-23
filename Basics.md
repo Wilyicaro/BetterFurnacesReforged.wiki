@@ -1,5 +1,5 @@
 The furnaces added by the mod have an interface similar to vanilla, but without the recipe book and with 3 additional slots, which are only used to place the mod's upgrades
-**Example**
+1. **Example**
 
 ***
 
