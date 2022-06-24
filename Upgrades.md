@@ -2,7 +2,7 @@ These are improvements that are used in the upgrade slots of furnaces or forges,
 
 1. Alternative Fuel Upgrades
 * Liquid Fuel Upgrade |  Add a lava tank to the furnace with 4000mb(four lava buckets) of limit on Furnaces, and 8000mb on Forges(eight lava buckets)
-* Energy Upgrade |  Makes the forge/furnace use FE([Forge Energy](https://ftb.fandom.com/wiki/Forge_Energy)) energy as fuel with a energy cell of 16kFE of limit on furnaces and 64kFE on forges.
+* Energy Upgrade |  Makes the forge/furnace use FE([Forge Energy](https://ftb.fandom.com/wiki/Forge_Energy)) energy as fuel with a energy cell of 16kFE on furnaces and 64kFE on forges.
 2. Processing Upgrades
 * Ore Processing Upgrade | Doubles the amount that each molten ore gives
 * Advanced Ore Processing Upgrade | Doubles the amount that each molten ore gives, and is unbreakable
