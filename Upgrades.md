@@ -17,7 +17,10 @@ These are improvements that are used in the upgrade slots of furnaces or forges,
 * Input Upgrade |  Adds a side management in the furnace/forge where items automatically enter from nearby inventory block
 * Factory Upgrade |  Adds the possibility to enter and exit items automatically, from the sides configured within the furnace interface, and alters its functioning by the redstone signal
 6. Experience Tank Upgrade | Adds a liquid experience tank to the furnace, is dependent on mods that add this fluid like [Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing), can be changed in the config file
-7. Tier Upgrades | Work only in the furnace from 1 tier bellow, increases your tier without necessarily breaking the furnace
+7. Type Upgrades
+* Blasting Upgrade |  Makes the furnace become a blast furnace, increasing its speed proportionally and using its recipes
+* Smoking Upgrade |  Makes the furnace become a smoker, increasing its speed proportionally and using its recipes
+8. Tier Upgrades | Work only in the furnace from 1 tier bellow, increases your tier without necessarily breaking the furnace
 
 
 
