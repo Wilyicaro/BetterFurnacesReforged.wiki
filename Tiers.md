@@ -11,6 +11,7 @@ The base mod primarily consists of new 5 tiers of furnaces
 9- Extreme 50x more faster than vanilla furnace
 
 The addon Ultimate Furnaces has 5 tiers of furnaces
+
 1- Copper 1.15x more faster than vanilla furnace
 
 3- Steel 1.6x more faster than vanilla furnace
